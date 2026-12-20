@@ -19,6 +19,14 @@ test('presets preserve physical and explicit digital sizes', () => {
     au: [null, [413, 531], [null, null]],
     cn: [[354, 472], null, [40, 120]],
     'cn-print': [null, [390, 567], [null, null]],
+    'in-visa': [[600, 600], null, [10, 300]],
+    sg: [[400, 514], null, [null, 8000]],
+    nz: [[1200, 1600], null, [250, 5000]],
+    ibps: [[200, 230], null, [20, 50]],
+    upsc: [[600, 600], null, [20, 300]],
+    neet: [[413, 531], [413, 531], [10, 200]],
+    jee: [[413, 531], [413, 531], [10, 300]],
+    pan: [[197, 276], [295, 413], [null, 20]],
     custom: [[413, 531], [413, 531], [null, null]],
   });
   assert.deepEqual(sheets['4x6'].pixels, [1200, 1800]);

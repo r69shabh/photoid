@@ -74,6 +74,18 @@ test('the Pages build publishes the canonical URL, offers, social card, and craw
       ['schengen-visa-photo-size', 'eu', /70–80%/],
       ['india-passport-photo-size', 'in', /630 × 810 pixel/],
       ['oci-photo-requirements', 'oci', /200 × 200 to 900 × 900 pixels/],
+      ['india-evisa-photo-size', 'in-evisa', /350 × 350 pixels/],
+      ['india-visa-photo-size', 'in-visa', /maximum 300 KB/],
+      ['dv-lottery-photo-size', 'us', /240 kB or less/],
+      ['singapore-passport-photo-size', 'sg', /400 × 514 pixels/],
+      ['new-zealand-passport-photo-size', 'nz', /250 KB and 5 MB/],
+      ['australia-passport-photo-size', 'au', /32–36 mm/],
+      ['canada-passport-photo-size', 'ca', /50 mm wide by 70 mm high/],
+      ['ibps-photo-size', 'ibps', /200 × 230 pixels/],
+      ['upsc-photo-size', 'upsc', /350 × 350 pixels/],
+      ['neet-photo-size', 'neet', /10 kb and 200 kb/],
+      ['jee-main-photo-size', 'jee', /10 kb and 300 kb/],
+      ['pan-card-photo-size', 'pan', /20 KB maximum/],
       ['print-passport-photos-4x6', null, /1200 × 1800 pixels/],
     ];
     const guidePages = [];

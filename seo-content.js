@@ -138,6 +138,301 @@ export const guides = [
     ],
   },
   {
+    slug: 'india-evisa-photo-size',
+    preset: 'in-evisa',
+    label: 'India e-Visa photo · square JPEG',
+    title: 'India e-Visa Photo Size: Pixels, KB Limit & Background',
+    description: 'India e-Visa photo requirements: square JPEG, at least 350×350 pixels, 10 KB to 1 MB, white background. Crop and compress it in your browser.',
+    facts: [
+      ['File', 'JPEG, minimum 10 KB and maximum 1 MB. The minimum dimensions are 350 × 350 pixels.'],
+      ['Photo', 'A recent, clear, front-facing photograph with a white or light-coloured background.'],
+      ['Do not reuse the passport image', 'The e-Visa portal says not to crop your passport page to use as the photograph. Applications with unclear photos can be rejected.'],
+    ],
+    steps: [
+      'Take a new front-facing photo against a plain white wall with even light and no shadows.',
+      'Open the India e-Visa preset. PhotoID crops to a 600 × 600 pixel square, inside the portal’s limits. Adjust the crown and chin guides.',
+      'Download the Digital JPG with Pro and upload it on the e-Visa portal’s Upload Photograph step.',
+    ],
+    faq: [
+      ['Is the India e-Visa photo the same as the regular India visa photo?', 'No. The e-Visa portal allows up to 1 MB. The regular online visa application allows 10–300 KB and 350–1000 pixels square. PhotoID has a separate preset for each.'],
+      ['What size in pixels should an India e-Visa photo be?', 'At least 350 × 350 pixels. PhotoID exports 600 × 600 pixels.'],
+    ],
+    sources: [
+      ['Bureau of Immigration: e-Visa sample form with photo specifications', 'https://indianvisaonline.gov.in/evisa/images/SampleForm.pdf'],
+      ['Indian e-Visa portal', 'https://www.indianvisaonline.gov.in/evisa/'],
+    ],
+  },
+  {
+    slug: 'india-visa-photo-size',
+    preset: 'in-visa',
+    label: 'India visa photo · 10–300 KB square',
+    title: 'India Visa Photo Size for Online Application: 10–300 KB Square JPEG',
+    description: 'India visa online photo upload rules: square JPEG, 350 to 1000 pixels, 10–300 KB, full head on a plain light background. Make it in your browser.',
+    facts: [
+      ['File', 'JPEG, minimum 10 KB and maximum 300 KB.'],
+      ['Dimensions', 'Height and width must be equal: at least 350 × 350 pixels and at most 1000 × 1000 pixels.'],
+      ['Photo', 'Full face, front view, eyes open, head centred and shown from the top of the hair to the bottom of the chin. Plain white or light-coloured background, no shadows and no borders.'],
+    ],
+    steps: [
+      'Take a front-facing photo against a plain white or light wall with no shadows on your face or behind you.',
+      'Open the India visa preset. PhotoID crops to 600 × 600 pixels and keeps the JPEG between 10 and 300 KB.',
+      'Download the Digital JPG with Pro and upload it in the online visa application.',
+    ],
+    faq: [
+      ['Why does the India visa site reject my photo?', 'The upload page shows an error when the file is not JPEG, is outside 10–300 KB, is not square, or is outside 350–1000 pixels on each side.'],
+      ['Do I also need a printed photo?', 'Many Indian missions and visa centres ask for a printed photo with the signed application. Follow the checklist of the mission where you apply.'],
+    ],
+    sources: [
+      ['India Visa Online: photo requirements', 'https://indianvisaonline.gov.in/visa/instruction.html'],
+      ['India Visa Online: photo upload process', 'https://indianvisaonline.gov.in/visa/VSS_IMAGE.pdf'],
+    ],
+  },
+  {
+    slug: 'dv-lottery-photo-size',
+    preset: 'us',
+    label: 'DV lottery photo · 600 × 600 px',
+    title: 'DV Lottery Photo Size: 600×600 Pixels, 240 KB JPEG',
+    description: 'Diversity Visa (green card lottery) photo requirements: JPEG, 600×600 pixels, 240 KB or less, white or off-white background. Crop yours free.',
+    facts: [
+      ['Digital image', 'JPEG (.jpg), square, 600 × 600 pixels, 240 kB or less.'],
+      ['Scanning a print', 'An existing photo must be 2 × 2 inches (51 × 51 mm) scanned at 300 pixels per inch.'],
+      ['Photo', 'Head 1 to 1⅜ inches (22–35 mm) from chin to top of head on a 2 × 2 inch photo, plain white or off-white background, neutral expression, both eyes open, no eyeglasses. Photos must not be digitally altered to change your appearance.'],
+    ],
+    steps: [
+      'Take a recent photo against a plain white or off-white wall. Keep the original background.',
+      'Open the US preset. PhotoID crops to 600 × 600 pixels and keeps the JPEG under 240 KB.',
+      'Download the Digital JPG. The free export is watermarked, so activate Pro before you submit an entry.',
+    ],
+    faq: [
+      ['Can I use last year’s DV lottery photo?', 'Use a recent photo that shows your current appearance. The State Department reviews photos and can disqualify entries whose photo does not meet the requirements.'],
+      ['Do selectees need printed photos?', 'Yes. Each DV applicant brings two identical 2 × 2 inch photos printed on photo-quality paper to the interview.'],
+    ],
+    sources: [
+      ['US Department of State: visa photo requirements (Diversity Visa section)', 'https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/photos.html'],
+      ['US Department of State: digital image requirements', 'https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/photos/digital-image-requirements.html'],
+    ],
+  },
+  {
+    slug: 'singapore-passport-photo-size',
+    preset: 'sg',
+    label: 'Singapore ICA photo · 400 × 514 px',
+    title: 'Singapore Passport & IC Photo Size: 400×514 Pixels (ICA)',
+    description: 'ICA online photo size for Singapore passport and identity card applications: 400×514 pixels, JPG or PNG, up to 8 MB. Resize yours in the browser.',
+    facts: [
+      ['Online submission', 'The photograph must be 400 × 514 pixels when uploaded through ICA e-Services.'],
+      ['File', 'JPG, JPEG, HEIC, HEIF or PNG, 8 MB at most.'],
+      ['Photo', 'A new colour photograph that follows ICA’s guidelines. You may resize it, but must not alter it in any other way, including facial features and filters. Hard-copy photos need a matte or semi-matte finish.'],
+    ],
+    steps: [
+      'Ask someone to take your photo; ICA says selfies usually fail its requirements.',
+      'Open the Singapore ICA preset and frame your head with the guides. PhotoID exports exactly 400 × 514 pixels.',
+      'Download the Digital JPG with Pro and upload it in the ICA e-Service.',
+    ],
+    faq: [
+      ['Can I take a Singapore passport photo with my phone?', 'ICA allows phone photos resized to the required dimensions, as long as the photo is not altered or enhanced in any other way.'],
+      ['What is 400 × 514 pixels in millimetres?', 'It has the same shape as a 35 × 45 mm passport photo.'],
+    ],
+    sources: [
+      ['Immigration & Checkpoints Authority: photo guidelines', 'https://www.ica.gov.sg/photo-guidelines'],
+    ],
+  },
+  {
+    slug: 'new-zealand-passport-photo-size',
+    preset: 'nz',
+    label: 'New Zealand passport photo · online',
+    title: 'New Zealand Passport Photo Size: Pixels, KB & 3:4 Ratio',
+    description: 'NZ passport photo requirements online: 3:4 portrait JPG, 900–4500 pixels wide, 1200–6000 high, 250 KB to 5 MB. Crop to the right ratio in your browser.',
+    facts: [
+      ['Dimensions', 'Between 900 and 4500 pixels wide and between 1200 and 6000 pixels high, in a 3:4 portrait aspect ratio.'],
+      ['File', '.jpg or .jpeg, in colour, between 250 KB and 5 MB. Scans of printed photos are not accepted.'],
+      ['Photo', 'Less than six months old, taken by someone else from about 1.5 m at eye level, with a plain light-coloured background and a clear gap around the head. Do not use filters, editing or AI tools.'],
+    ],
+    steps: [
+      'Have someone take the photo from about 1.5 m away, including your shoulders and upper chest, against a plain light background.',
+      'Open the New Zealand preset. PhotoID only crops, to 1200 × 1600 pixels, and keeps the file between 250 KB and 5 MB. Leave the background as Original.',
+      'Download the Digital JPG with Pro, then test it in the official online photo checker before you apply.',
+    ],
+    faq: [
+      ['Why does the NZ photo checker give an aspect ratio error?', 'The photo must be portrait with a 3:4 width-to-height ratio. Cropping to 1200 × 1600 pixels gives exactly that ratio.'],
+      ['My photo is under 250 KB. What now?', 'Start from a larger original. Photos saved from email or chat apps are often shrunk below the minimum.'],
+    ],
+    sources: [
+      ['New Zealand Passports: technical requirements', 'https://passports.govt.nz/passport-photos/check-your-photo-meets-the-technical-requirements'],
+      ['New Zealand Passports: passport photos', 'https://passports.govt.nz/passport-photos/'],
+    ],
+  },
+  {
+    slug: 'australia-passport-photo-size',
+    preset: 'au',
+    label: 'Australia passport photo · 35 × 45 mm',
+    title: 'Australian Passport Photo Size: 35×45 mm, Face 32–36 mm',
+    description: 'Australian passport photo size: 35–40 mm wide, 45–50 mm high, face 32–36 mm chin to crown, white or light grey background. Lay out a print sheet.',
+    facts: [
+      ['Photo size', '35–40 mm wide and 45–50 mm high. The face must measure 32–36 mm from chin to crown.'],
+      ['Print quality', 'Two photos less than six months old, colour, dye-sublimation prints (not inkjet) on glossy paper of at least 200 gsm.'],
+      ['Photo', 'Plain white or light grey background, no retouching, neutral expression, no glasses unless medically required.'],
+    ],
+    steps: [
+      'Take an unretouched photo against a plain white or light grey background.',
+      'Open the Australia preset, fit the crown and chin guides, and export a print sheet with Pro.',
+      'Have the sheet printed at 100% by a lab that uses dye-sublimation printing, then measure a cut photo.',
+    ],
+    faq: [
+      ['Can I print an Australian passport photo at home?', 'Not on an inkjet printer. The Australian Passport Office requires dye-sublimation prints on glossy paper of at least 200 gsm.'],
+      ['Does Australia recommend online photo tools?', 'No. The Australian Passport Office recommends a professional passport photo provider. Use PhotoID only to prepare a layout your print provider can produce.'],
+    ],
+    sources: [
+      ['Australian Passport Office: passport photos', 'https://www.passports.gov.au/PhotoGuidelines'],
+    ],
+  },
+  {
+    slug: 'canada-passport-photo-size',
+    preset: 'ca',
+    label: 'Canada passport photo · 50 × 70 mm',
+    title: 'Canada Passport Photo Size: 50×70 mm and Why You Need a Studio',
+    description: 'Canadian passport photos are 50×70 mm with a 31–36 mm face and must be taken and printed by a commercial photographer. Check the rules before you pay.',
+    facts: [
+      ['Size', '50 mm wide by 70 mm high (2 × 2¾ inches). The face must measure 31–36 mm from chin to crown.'],
+      ['Who takes it', 'A commercial photographer or photo studio, in person. Photos printed at home are not accepted.'],
+      ['No editing', 'Canada rejects altered photos, including cropping around the head, background changes, filters and AI tools.'],
+    ],
+    steps: [
+      'Open the Canada preset to see the 50 × 70 mm frame and face-height guides for reference.',
+      'Give the official requirements page to a commercial photographer and have two identical photos taken and printed.',
+      'Measure the face height on the print (31–36 mm) before you leave the studio.',
+    ],
+    faq: [
+      ['Can PhotoID make my Canadian passport photo?', 'No. Canada requires a commercial photographer and unaltered prints, so PhotoID shows this format for reference only and does not export it.'],
+      ['Is a 2 × 2 inch US photo accepted for a Canadian passport?', 'No. Canadian passport photos are 50 × 70 mm.'],
+    ],
+    sources: [
+      ['Government of Canada: passport photo requirements', 'https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/photos.html'],
+    ],
+  },
+  {
+    slug: 'ibps-photo-size',
+    preset: 'ibps',
+    label: 'IBPS photo · 200 × 230 px, 20–50 KB',
+    title: 'IBPS Photo Size: 200×230 Pixels, 20–50 KB (PO, Clerk, RRB)',
+    description: 'IBPS photograph upload size: 4.5 × 3.5 cm, 200×230 pixels preferred, 20–50 KB, light background. Resize and compress your photo in the browser.',
+    facts: [
+      ['Dimensions', '200 × 230 pixels (preferred), for a 4.5 cm × 3.5 cm photograph.'],
+      ['File size', 'Between 20 KB and 50 KB. The system does not let you continue until the photograph meets the specifications.'],
+      ['Photo', 'A recent passport-style colour picture against a light-coloured, preferably white, background. No caps, hats or dark glasses; religious headwear must not cover the face.'],
+    ],
+    steps: [
+      'Take a colour photo against a white or light wall, looking straight at the camera.',
+      'Open the IBPS preset. PhotoID exports 200 × 230 pixels and keeps the JPG between 20 and 50 KB.',
+      'Download the Digital JPG with Pro and upload it in the IBPS application form.',
+    ],
+    faq: [
+      ['What is the IBPS signature size?', 'IBPS guidelines prefer 140 × 60 pixels for the signature. The KB limit is stated in each notification, so check yours.'],
+      ['Is a live photo also needed?', 'Recent IBPS guidelines also ask candidates to capture a live photograph by webcam or phone during the application.'],
+    ],
+    sources: [
+      ['IBPS: guidelines for scanning and upload of documents (in each recruitment notification)', 'https://www.ibps.in/'],
+    ],
+  },
+  {
+    slug: 'upsc-photo-size',
+    preset: 'upsc',
+    label: 'UPSC photo · 20–300 KB JPG',
+    title: 'UPSC Photo Size: 20–300 KB JPG, 350 to 1000 Pixels',
+    description: 'UPSC photograph upload rules: JPG, 20–300 KB, 350×350 to 1000×1000 pixels, white background, face filling ¾, name and date on the photo.',
+    facts: [
+      ['File', 'JPG, not less than 20 KB and not more than 300 KB.'],
+      ['Resolution', 'Minimum 350 × 350 pixels and maximum 1000 × 1000 pixels.'],
+      ['Photo', 'White background, with ¾ of the photograph showing the full face from the top of the hair to the bottom of the chin. The candidate’s name and the date of the photo must appear at the bottom, and the photo must be no more than 10 days old when applications open.'],
+    ],
+    steps: [
+      'Take a new photo against a white background with your name and the date shown at the bottom, as UPSC’s sample photograph shows.',
+      'Open the UPSC preset and frame the photo so the name and date stay visible. PhotoID exports 600 × 600 pixels between 20 and 300 KB.',
+      'Download the Digital JPG with Pro and upload it in Part II of the application.',
+    ],
+    faq: [
+      ['Does PhotoID add the name and date for me?', 'No. Include them when the photo is taken, and keep your appearance the same at every stage of the examination.'],
+      ['What is the UPSC signature size?', 'The signature uses the same file limits: JPG between 20 KB and 300 KB.'],
+    ],
+    sources: [
+      ['UPSC: examination FAQ (photograph and signature)', 'https://www.upsc.gov.in/sites/default/files/FAQ-Examination-engl-090724.pdf'],
+      ['UPSC: online recruitment application FAQ', 'https://www.upsc.gov.in/sites/default/files/RecttORAFAQ-Engl-070325.pdf'],
+    ],
+  },
+  {
+    slug: 'neet-photo-size',
+    preset: 'neet',
+    label: 'NEET photo · 10–200 KB',
+    title: 'NEET Photo Size: 10–200 KB JPG, White Background, 80% Face',
+    description: 'NEET (UG) passport-size photo upload rules: JPG/JPEG, 10 kb to 200 kb, white background, 80% face with ears visible. Compress yours in the browser.',
+    facts: [
+      ['File', 'JPG/JPEG, clearly legible, between 10 kb and 200 kb.'],
+      ['Photo', 'A recent passport-size photograph, colour or black and white, against a white background. The face, without a mask and with ears visible, should fill 80% of the image.'],
+      ['Other uploads', 'The signature file is JPG/JPEG between 10 kb and 100 kb. NTA also asks for a live photograph during the application.'],
+    ],
+    steps: [
+      'Take a photo against a white background with both ears visible.',
+      'Open the NEET preset and move the crown and chin guides so your face fills most of the frame. PhotoID keeps the JPG between 10 and 200 KB.',
+      'Download the Digital JPG with Pro. Use the same photo for prints: NTA advises keeping 6–8 passport-size copies.',
+    ],
+    faq: [
+      ['What pixel size should a NEET photo be?', 'The bulletin sets a KB range, not pixel dimensions. PhotoID exports a 35 × 45 mm passport-size photo at 413 × 531 pixels.'],
+      ['Which year do these rules come from?', 'The NEET (UG) 2026 Information Bulletin. Read the bulletin for your year before you upload.'],
+    ],
+    sources: [
+      ['NTA: NEET (UG) 2026 Information Bulletin', 'https://www.nta.gov.in/cms/uploads/neet_Information_Bulletin_2026_6aee60b758.pdf'],
+      ['NTA: NEET (UG) website', 'https://neet.nta.nic.in/'],
+    ],
+  },
+  {
+    slug: 'jee-main-photo-size',
+    preset: 'jee',
+    label: 'JEE Main photo · 10–300 KB',
+    title: 'JEE Main Photo Size: 10–300 KB JPG with 80% Face',
+    description: 'JEE (Main) photograph upload rules from NTA: passport size, JPG/JPEG, 10 kb to 300 kb, white background, 80% face with ears visible.',
+    facts: [
+      ['File', 'JPG/JPEG, passport size, between 10 kb and 300 kb.'],
+      ['Photo', 'Recent and in colour, against a white background, with 80% face (without mask) visible including ears. Spectacles are allowed only if you wear them regularly.'],
+      ['Not accepted', 'Polaroid and computer-generated photos. Applications with unclear photos can be rejected.'],
+    ],
+    steps: [
+      'Take a real photo against a white wall with both ears visible. Keep the original background.',
+      'Open the JEE Main preset and fit the head guides. PhotoID keeps the JPG between 10 and 300 KB.',
+      'Download the Digital JPG with Pro and upload it in the application form.',
+    ],
+    faq: [
+      ['Is the JEE Main limit 200 KB or 300 KB?', 'It has changed between sessions: older bulletins said 10–200 kb and the 2025 notice said 10–300 kb. Use the Max KB setting in Pro if your bulletin gives a lower limit.'],
+      ['Can I replace the background?', 'NTA rejects computer-generated photos, so take the photo against a real white background instead.'],
+    ],
+    sources: [
+      ['NTA: public notice on JEE (Main) 2025 photograph specifications', 'http://nta.ac.in/Download/Notice/Notice_20250116172121.pdf'],
+      ['NTA: JEE (Main) website', 'https://jeemain.nta.nic.in/'],
+    ],
+  },
+  {
+    slug: 'pan-card-photo-size',
+    preset: 'pan',
+    label: 'PAN card photo · 2.5 × 3.5 cm',
+    title: 'PAN Card Photo Size: 3.5×2.5 cm, 200 DPI, 20 KB (Protean/NSDL)',
+    description: 'PAN card photo size for Protean (NSDL) online applications: 3.5 × 2.5 cm colour JPEG at 200 DPI, 20 KB maximum. Signature: 2 × 4.5 cm, 10 KB.',
+    facts: [
+      ['Photograph', 'Colour JPEG, 3.5 × 2.5 cm at 200 DPI, 20 KB maximum. At 200 DPI that is about 197 × 276 pixels.'],
+      ['Signature', 'Colour JPEG, 2 × 4.5 cm at 200 DPI, 10 KB maximum.'],
+      ['Scope', 'These figures are from Protean’s guidelines for applications signed with a Digital Signature Certificate. UTIITSL applications use different sizes.'],
+    ],
+    steps: [
+      'Take a clear colour photo against a plain light background.',
+      'Open the PAN preset. PhotoID exports about 197 × 276 pixels and compresses the JPG to 20 KB or less.',
+      'Download the Digital JPG with Pro, or a print sheet of 2.5 × 3.5 cm photos for a paper form.',
+    ],
+    faq: [
+      ['Why is my PAN photo rejected for size?', 'The limit is 20 KB, far smaller than a phone photo. It must be resized to about 197 × 276 pixels and compressed.'],
+      ['Is the PAN photo the same size as a passport photo?', 'No. A PAN photo is 2.5 × 3.5 cm, smaller than the 3.5 × 4.5 cm Indian passport photo.'],
+    ],
+    sources: [
+      ['Protean (NSDL): guidelines for DSC-based PAN applications', 'https://tin.tin.nsdl.com/pan/InstructionDSC.html'],
+    ],
+  },
+  {
     slug: 'print-passport-photos-4x6',
     label: 'Print passport photos on 4 × 6 paper',
     title: 'How to Print Passport Photos on 4×6 Paper at Actual Size',
